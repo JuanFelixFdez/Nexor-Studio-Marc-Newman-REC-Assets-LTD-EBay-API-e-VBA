@@ -1,0 +1,2 @@
+
+    imgPath = "C:\Temp\small-town-houses-hill-overlooking-ocean-colorful-background-scene-has-peaceful-serene-mood-381649110-3655190456.jpg"
